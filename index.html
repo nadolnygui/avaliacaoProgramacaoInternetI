@@ -1,0 +1,69 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>FitZone Academia</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">FitZone</a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#planos" class="nav-link">Planos</a></li>
+                    <li><a href="#treinos" class="nav-link">Treinos</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#planos" class="btn btn-primary d-none-mobile">Matricule-se</a>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div id="carousel" class="carousel">
+                <div class="carousel-slide active">
+                    <img src="./img/slide01.jpg" alt="Academia" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Transforme seu corpo</h1>
+                        <p>Treinos personalizados e estrutura moderna para você evoluir.</p>
+                        <a href="#planos" class="btn btn-primary">
+                            Ver Planos
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="./img/slide02.jpg" alt="Treino" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Supere seus limites</h1>
+                        <p>Equipe profissional para te acompanhar em cada etapa.</p>
+                        <a href="#contato" class="btn btn-primary">
+                            Agendar Visita
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev" id="btn-prev">
+                <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel-control next" id="btn-next">
+                <i class="ph ph-caret-right"></i>
+            </button>
+        </section>
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
